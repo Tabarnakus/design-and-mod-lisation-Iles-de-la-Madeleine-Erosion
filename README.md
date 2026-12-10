@@ -1,5 +1,7 @@
 # Magdalen Islands: restarting the sand cycle
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25057041.svg)](https://doi.org/10.5281/zenodo.25057041)
+
 Evidence register of coastal works, costs and measured outcomes on the Îles-de-la-Madeleine (Québec), with a testable design hypothesis.
 
 **Status: working draft v0.1.** Published to be checked and criticized. The sand-budget model (branch A0) is not included yet; it will come in v0.2.
@@ -52,4 +54,4 @@ Paper and data: [CC BY 4.0](LICENSE). Facts reproduced from third-party document
 
 ## Citation
 
-See [`CITATION.cff`](CITATION.cff). A DOI will be added once the Zenodo archive is created.
+See [`CITATION.cff`](CITATION.cff). Zenodo archive: [doi.org/10.5281/zenodo.25057041](https://doi.org/10.5281/zenodo.25057041).
