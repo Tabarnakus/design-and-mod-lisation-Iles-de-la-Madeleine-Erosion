@@ -1,0 +1,7 @@
+# Legal framework (status: still UNCERTAIN; partial progress 2026-12-10)
+- Decree 749-2018 of 13 June 2018 authorizes Mines Seleine's 10-year maintenance dredging of the Grande Entrée channel. Most sediment goes to sea disposal site E; part may go to a terrestrial site of ~10,000 m3 so the MTQ can reuse it as fill. Source: RAE (analysis report) dated 2 June 2022, https://www.environnement.gouv.qc.ca/evaluations/decret/2022/1400-2022-rae.pdf (A, page not retrieved).
+- That 2022 amendment request covered sand management but states beach-nourishment works are not covered by the amended decree; the MTQ must obtain its own authorizations. Same source.
+- Sediment quality: sand accumulating in the channel is unlikely to be of concern for contamination; characterization results are to be filed 15 days before dredging; if contamination is high the sand stays in place. Same source.
+- Another analysis report (decree 1060-2019 modification, file 1476-2021) cites beach recharge needed at Pointe-aux-Loups after the hurricane: https://www.environnement.gouv.qc.ca/evaluations/decret/2021/1476-2021-rae.pdf (A). What decree 1060-2019 covers: not confirmed.
+- Sea disposal needs an ECCC permit and DFO authorization (RAE 749-2018).
+- Environment Quality Act regulation text on dredged-sediment reuse, ministry sediment guidance, exemption decree numbers and dates for Pointe-aux-Loups and La Martinique, Gazette officielle entries, real delays: not found.

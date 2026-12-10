@@ -1,0 +1,6 @@
+parametre,valeur,unite,source,niveau_preuve,notes
+niveau_marin_relatif_2100_Ouranos_high,1.41–1.60,m,Ouranos,A,"High scenario (RCP8.5 median + 65 cm West Antarctica). Conflict with SSP5-8.5 value."
+niveau_marin_relatif_2100_SSP5-8.5,0.87,m,"Ouranos / Municipality 2024 presentation",B,"SSP5-8.5 at Cap-aux-Meules. Separate row; conflict logged in conflits.md."
+marnage_HHWLT_LLWLT,1.05,m,"CHS Cap-aux-Meules gauge 01970",A,"Higher High Water Large Tide 1.41 m – Lower Low Water Large Tide 0.36 m."
+mean_water_level,1.01,m,"CHS Cap-aux-Meules gauge 01970",A,"Mean water level."
+highest_recorded,2.70,m,"CHS Cap-aux-Meules gauge 01970",A,"Highest recorded water level 2022-09-24 (Fiona period)."

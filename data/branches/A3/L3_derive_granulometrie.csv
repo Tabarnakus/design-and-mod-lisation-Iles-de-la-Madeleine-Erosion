@@ -1,0 +1,9 @@
+item,site_or_cell,value,unit,method_or_type,source,niveau_preuve,notes
+drift_direction,Baie_de_Plaisance,convergent to centre; divergent at ends,,photo-interpretation + profiles,Bernatchez et al. 2010 UQAR,B,"Accumulation at centre >1 m/yr over 5.7 km (1963-2008). Cells: Anse aux Étangs, main bay, Sandy Hook."
+drift_direction,Pointe-aux-Loups,NE (south to north),,photo-interpretation + profiles,Bernatchez et al. 2010/2012 UQAR,B,"Some local accretion NE of Cap du Dauphin."
+drift_rate,all cells,introuvable,m3/yr,,,,
+beach_budget,global beaches,net +1300 (erosion 294800; sedimentation 296100),m3/yr,beach profiles 500 m cells,Dubois ~1990,B,
+d50,Grande-Entrée channel (dredged sand),0.25,mm,sand (coarse to medium),"BAPE Grande-Entrée dredging impact study 2005 (CJB Environnement)",B,"2005 sampling"
+d50,Baie de Plaisance beaches,introuvable,mm,medium to fine sand,Bernatchez et al. 2010,B,
+d50,Pointe-aux-Loups beaches,introuvable,mm,sand,Bernatchez et al. 2010,B,"Reported in the 2010 report; value with page not extracted"
+grain_range,sandstone cliffs,0.06-0.5,mm,friable red sandstone,BAPE Grande-Entrée documents,B,

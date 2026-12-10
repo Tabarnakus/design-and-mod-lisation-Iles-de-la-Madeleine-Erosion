@@ -1,0 +1,13 @@
+item,metric,value,unit,context,source,evidence,accessed
+sand fence,sand accumulation,0.9-1.8,m of sand height per year,"Britain, suitable sites; NOT m3/m/yr; no Magdalen data",https://conservationhandbooks.com/sand-dunes-introduction/dune-profiling-and-stabilisation/fencing/,C,2026-12-09
+sand fence,capture rate,not found,m3/m/yr,,,,2026-12-09
+sand fence,capital cost,"500-2,500",GBP per 100 m length,"Wales, undated",https://cyfoethnaturiolcymru.gov.uk/media/685972/cym-report-207-advice-options-for-sand-dune-management-for-flood-and-coastal-defence.pdf,A/B,2026-12-09
+marram planting (A. arenaria),cost,"100-1,500",GBP per 100 m2,"Wales, undated; Magdalen species is A. breviligulata: not found in sources",same Wales report,A/B,2026-12-09
+sand recycling/placement,cost,5-50,GBP per m3,Wales,same Wales report,A/B,2026-12-09
+sand fence/marram,lifetime,not found,years,,,,2026-12-09
+marram (A. breviligulata) restoration,survival,90,%,"Îles-de-la-Madeleine, 2009, 204 m2 restored, 3,400 plants, sand catchers; DFO action plan (page not found)",https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/343785.pdf,A,2026-12-10
+marram (A. breviligulata),native status,dominates Îles dune landscape,,same DFO plan; also Dalpé et al. 2016 mycorrhiza study of Magdalen plants (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11166759/),,A,2026-12-10
+marram planting,cost,not found,CAD per area/plant,Magdalen Islands,,,2026-12-10
+"sand fence + beach-grass restoration (urban beach, site not identified in my snippet)",sand accretion,2 (avg annual); ~12 m3/m total,m3 per m shoreline per yr,Not a cold-climate or Quebec case; not transferable as a rate,https://www.frontiersin.org/articles/10.3389/fmars.2023.1187488/full,B/C,2026-12-10
+Le Goulet NB structures+nourishment,net accretion,71.9 m3/m in 5 yr (A4 calc ~14 m3/m/yr),m3/m,"Includes nourishment, so not a pure fence capture rate",https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4073287,B/C,2026-12-10
+sand fence Québec/Maritimes,"capture rate pure fence, m3/m/yr",not found,,,,,2026-12-10

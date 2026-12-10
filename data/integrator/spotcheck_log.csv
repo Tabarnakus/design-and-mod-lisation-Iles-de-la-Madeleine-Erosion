@@ -1,0 +1,12 @@
+date,branch,item_checked,source,result,note
+2026-12-09,A1,"La Grave 37,800 m³, 640 m, 7.4 M$",Municipalité des Îles-de-la-Madeleine 2022-06-22 (S01),confirmed,
+2026-12-09,A1,"Pointe-aux-Loups: sand migrated faster than expected; tubes partly exposed; 216,000 t project; ~19,000 t in tubes",CFIM 2024-12-09 (S11),confirmed,"13,800 t talus site attribution unresolved (conflict C7)"
+2026-12-09,A1,"La Martinique start 2026-09-14, 52.6 M$, ~2 km, exposed vs covered tube comparison",MTMD project page (S20),confirmed,32.1 M$ contract not on this page
+2026-12-09,A3,"Bernatchez 2012 table 19: −0.24 historical; −1.10/−0.30/−0.34 by type; −0.66 probable 2060",Bernatchez et al. 2012 p. 58,confirmed (numbers),"branch errors: −0.66 used as range minimum; evidence level should be B — corrected in round 2"
+2026-12-09,A3,Sea level 2100 1.41–1.60 m,Ouranos,confirmed as high scenario,0.87 m SSP5-8.5 logged as conflict — corrected in round 2
+2026-12-09,A5,"Coastal Assembly +90 ft in 6 months",Fast Company 2026-09-25,"evidence C, not A/B",corrected in round 2
+2026-12-10,A2,STAC item S2A_20TNT_20240703_0_L2A (date; cloud cover; tile footprint),Earth Search STAC,confirmed,"STAC time 15:09:50Z"
+2026-12-10,A2,MTMD recharge programme to 2030 at four sectors; no per-sector volumes,MTMD Route 199 page (S19),confirmed,
+2026-12-10,A4,"Columbia River mouth: 6.3 Mm³ placed nearshore; Benson Beach −2.1±0.8 Mm³ over 5 yr; berm 216,000 m³ ~50% dispersed in 169 d (model), 9–17% to shoreface",USGS OFR 2020-1045; Stevens et al. 2023,confirmed (abstract level),
+2026-12-10,A1,"La Martinique contract: Les Entreprises P.E.C. inc., 32,103,999.50 $, tender 6311-25-0101",aoquebec.ca (S76),confirmed,
+2026-12-10,A3,"CHS 01970: HHWLT 1.41 m, LLWLT 0.36 m, MWL 1.01 m, highest 2.70 m on 2022-09-24",tides.gc.ca station 01970,confirmed,

@@ -1,0 +1,5 @@
+type_cote,taux_moyen_m_an,min_m_an,max_m_an,source,niveau_preuve,notes
+tous_types,-0.24,introuvable,introuvable,"Bernatchez et al. 2012 (LDGIZC UQAR)",B,"Mean 1963–2008. True spatial min/max of individual measurements not extracted; page numbers for extremes introuvable."
+falaise_meuble_basse,-1.10,introuvable,introuvable,"Bernatchez et al. 2012",B,"Mean for low soft cliff type, not the global range minimum."
+plage_sable,-0.20,introuvable,introuvable,"Bernatchez et al. 2012",B,"Approximate mean for sandy beaches."
+accumulation,+0.14,introuvable,introuvable,"Bernatchez et al. 2012",B,"Reported positive rate for accumulation sectors; exact page not extracted."

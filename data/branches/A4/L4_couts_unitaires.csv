@@ -1,0 +1,5 @@
+case,original_cost,currency,year,per_m3_original_A4_calc,cad_reference_year,fx_and_index,note
+Sand Engine,70 M (placement ~50 M),EUR,2011,3.26 gross,not found,no sourced FX rate or CPI index retrieved,see conflicts.md
+Bacton–Walcott,20 M,GBP,2019,11.1,not found,same,includes 13 M terminal operators
+Pointe-aux-Loups,37.3 M announced,CAD,2023,~311 (not comparable),311 nominal 2023 dollars,none needed,"includes dredging, storage, geotextile tubes, rock; announced not spent"
+Wales dune guidance,5-50 per m3,GBP,undated,5-50,not found,"no year, no FX",
