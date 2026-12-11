@@ -34,6 +34,16 @@ An independent public audit of the beach-nourishment works on the Îles-de-la-Ma
 
 The v0.1 paper says no post-placement sand volume was found for any project. That is wrong: Goudreault (2025) reports survey-derived volumes for La Martinique and Pointe-aux-Loups (2018–2019). The correction is made in paper v0.2 (section 1.5); the volumes are in [`data/branches/A1/A1_S67_islands_evidence.csv`](data/branches/A1/A1_S67_islands_evidence.csv).
 
+## Related work by others (checked 2026-12-11)
+
+- **UQAR (LDGIZC) beach-nourishment monitoring programme, phase 2.** 1.5 M\$ from the Québec government, 2025-26 to 2026-27, sites include the Îles-de-la-Madeleine. Its results are not yet public; it likely holds the post-2019 surveys this project lacks. [Announcement, 27 May 2025](https://www.quebec.ca/nouvelles/actualites/details/prevention-des-sinistres-15-m-a-luniversite-du-quebec-a-rimouski-pour-la-recherche-scientifique-63167)
+- **Caulet, Bernatchez et al. (EGU 2025).** La Grave (Havre-Aubert) gravel nourishment during Fiona: in-situ surveys days before and after the storm, XBeach simulations with and without the nourishment. The abstract reports reduced submersion and no significant offshore loss; no figures yet. [Abstract](https://meetingorganizer.copernicus.org/EGU25/EGU25-16109.html)
+- **Auger (2025), UQAR M.Sc.** Geomorphological impact of post-tropical storm Dorian on low sandy coasts of the islands. Not yet read by the integrator. [PDF](https://semaphore.uqar.ca/3354/1/Jean-Gabriel_Auger_aout2025.pdf)
+- **BAPE report 398 (September 2026)** on the MTMD ten-year coastal programme (dossier 3211-02-322, whose filings this project uses). The MTMD proposes an annual public follow-up report through the environmental assessment registry. [Report](https://voute.bape.gouv.qc.ca/dl?id=00000803084)
+- **Université Laval biological monitoring of nourishments, phase 2** (1 M\$, 2025-26 to 2026-27), including La Grave.
+
+None of these contradicts the results here. They are to be read and cited in paper v0.3.
+
 ## Contents
 
 | Path | Content |
