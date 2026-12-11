@@ -9,6 +9,7 @@ authors:
     given-names: "Richard"
     alias: "Tabarnakus"
     affiliation: "Independent researcher, Québec, Canada"
+doi: "10.5281/zenodo.25096972"
 license: CC-BY-4.0
 repository-code: "https://github.com/Tabarnakus/design-and-mod-lisation-Iles-de-la-Madeleine-Erosion"
 keywords:
@@ -23,6 +24,9 @@ keywords:
   - shoreline model
   - reproducible research
 identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25096972"
+    description: "Zenodo archive of v0.2.0 (data and model release)"
   - type: doi
     value: "10.5281/zenodo.25057041"
     description: "Zenodo archive of v0.1"
