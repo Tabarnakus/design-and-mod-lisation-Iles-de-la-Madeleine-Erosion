@@ -1,6 +1,6 @@
 # Magdalen Islands: restarting the sand cycle
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25096972.svg)](https://doi.org/10.5281/zenodo.25096972)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25101461.svg)](https://doi.org/10.5281/zenodo.25101461)
 [![tests](https://github.com/Tabarnakus/design-and-mod-lisation-Iles-de-la-Madeleine-Erosion/actions/workflows/tests.yml/badge.svg)](https://github.com/Tabarnakus/design-and-mod-lisation-Iles-de-la-Madeleine-Erosion/actions/workflows/tests.yml)
 
 An independent public audit of the beach-nourishment works on the Îles-de-la-Madeleine (Québec): an open register of the money, the sand and the measured results, plus a decision analysis built on a reproducible sand-budget model.
@@ -84,7 +84,7 @@ The work is split into independent branches (A0 model, A1 works and money, A2 sa
 
 ```bash
 cd paper/build
-python3 build.py ../PAPER_iles_madeleine_v02.md ../Iles_de_la_Madeleine_sand_cycle_v0.2.pdf "Working paper v0.2 · 11 December 2026 · Data and model: DOI 10.5281/zenodo.25096972"   # pandoc + XeLaTeX
+python3 build.py ../PAPER_iles_madeleine_v02.md ../Iles_de_la_Madeleine_sand_cycle_v0.2.pdf "Working paper v0.2 · 11 December 2026 · DOI 10.5281/zenodo.25101461"   # pandoc + XeLaTeX
 ```
 
 ## Licence
@@ -95,5 +95,6 @@ Paper, data and code: [CC BY 4.0](LICENSE). Facts reproduced from third-party do
 
 See [`CITATION.cff`](CITATION.cff).
 
+- v0.3.0 (working paper v0.2): [10.5281/zenodo.25101461](https://doi.org/10.5281/zenodo.25101461)
 - v0.2.0 (data and model release): [10.5281/zenodo.25096972](https://doi.org/10.5281/zenodo.25096972)
 - v0.1 (working draft): [10.5281/zenodo.25057041](https://doi.org/10.5281/zenodo.25057041)
