@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 title: "Restarting the Sand Cycle on the Magdalen Islands: An Independent Audit of Beach-Nourishment Works, with an Open Register and a Reproducible Sand-Budget Model"
 type: dataset
-version: "0.2.0"
+version: "0.3.0"
 date-released: "2026-12-11"
 authors:
   - family-names: "Bélisle"

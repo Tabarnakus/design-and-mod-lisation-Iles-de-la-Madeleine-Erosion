@@ -5,7 +5,7 @@
 
 An independent public audit of the beach-nourishment works on the Îles-de-la-Madeleine (Québec): an open register of the money, the sand and the measured results, plus a decision analysis built on a reproducible sand-budget model.
 
-**Status: data and model release v0.2 (paper still v0.1).** Published to be checked and criticized.
+**Status: working paper v0.2** ([PDF](paper/Iles_de_la_Madeleine_sand_cycle_v0.2.pdf)), with the data and model release v0.2. Published to be checked and criticized.
 
 ## What this is, and what it is not
 
@@ -23,6 +23,7 @@ An independent public audit of the beach-nourishment works on the Îles-de-la-Ma
 
 **Measured results.**
 - Tide-corrected Sentinel-2 series, same-month (September) comparison: Pointe-aux-Loups transect F0110 moved +18.9 m (2022→2023, after the placement) and then −15.5 m (2023→2026).
+- An unnourished control 11 km away moved +8.6 m and −16.1 m over the same intervals: the retreat after 2023 is regional, and the part of the 2023 rise attributable to the placement is about 10 m, below the detection threshold.
 - Across all 172 transects, 2018→2026 net changes at the nourished sites stay within the ±12.3 m two-date detection threshold.
 
 **Decision analysis (model A0 v0.5, exploratory).**
@@ -31,13 +32,13 @@ An independent public audit of the beach-nourishment works on the Îles-de-la-Ma
 
 ## Correction to the v0.1 draft
 
-The v0.1 paper says no post-placement sand volume was found for any project. That is wrong: Goudreault (2025) reports survey-derived volumes for La Martinique and Pointe-aux-Loups (2018–2019). The correction will be in paper v0.2; the volumes are already in [`data/branches/A1/A1_S67_islands_evidence.csv`](data/branches/A1/A1_S67_islands_evidence.csv).
+The v0.1 paper says no post-placement sand volume was found for any project. That is wrong: Goudreault (2025) reports survey-derived volumes for La Martinique and Pointe-aux-Loups (2018–2019). The correction is made in paper v0.2 (section 1.5); the volumes are in [`data/branches/A1/A1_S67_islands_evidence.csv`](data/branches/A1/A1_S67_islands_evidence.csv).
 
 ## Contents
 
 | Path | Content |
 |---|---|
-| [`paper/`](paper/) | Working draft v0.1 (PDF, Markdown source, build script) |
+| [`paper/`](paper/) | Working paper v0.2 ([PDF](paper/Iles_de_la_Madeleine_sand_cycle_v0.2.pdf)), v0.1 draft kept for the record, Markdown sources, build script |
 | [`model/`](model/) | Branch A0: sand-budget model code, 32 tests, all results, model descriptions v0.2–v0.5, frozen predictions, reproduction script |
 | [`data/integrator/`](data/integrator/) | Evidence register, spot-check log, review rounds 1–4, briefs, inputs passed to A0, MSC50 grid points, branch logs |
 | [`data/branches/A1/`](data/branches/A1/) | Works register, spending evidence, Route 199 sand removal, 78-source catalogue, Goudreault (2025) extraction |
@@ -83,7 +84,7 @@ The work is split into independent branches (A0 model, A1 works and money, A2 sa
 
 ```bash
 cd paper/build
-python3 build.py ../PAPER_iles_madeleine_v01.md ../Iles_de_la_Madeleine_sand_cycle_v0.1.pdf   # pandoc + XeLaTeX
+python3 build.py ../PAPER_iles_madeleine_v02.md ../Iles_de_la_Madeleine_sand_cycle_v0.2.pdf "Working paper v0.2 · 11 December 2026 · Data and model: DOI 10.5281/zenodo.25096972"   # pandoc + XeLaTeX
 ```
 
 ## Licence
