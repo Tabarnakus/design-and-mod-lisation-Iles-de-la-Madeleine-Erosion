@@ -34,7 +34,7 @@ Regenerated on Python 3.13, numpy 2.5, pandas 3.0, from the code as delivered by
 | v0.3 | 3 | byte-identical |
 | v0.4 | 4 | byte-identical |
 | v0.5 | `A0_v0.5_F0110_fit.csv` | byte-identical |
-| v0.5 | `A0_v0.5_decisions_under_F0110_fit.csv` | see the repository README for the current status |
+| v0.5 | `A0_v0.5_decisions_under_F0110_fit.csv` | byte-identical (~35 min run) |
 | v0.5 | `A0_v0.5_F0110_fit_alt_reading.csv` | **no script in the delivered code produces this file**; requested from A0 |
 
 ## Main v0.5 results (exploratory, fitted to data already seen)

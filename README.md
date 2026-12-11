@@ -56,7 +56,7 @@ python -m pytest -q model/tests      # 32 tests
 python model/reproduce.py            # regenerates the fast results and compares them byte for byte
 ```
 
-The integrator regenerated every round on 2026-12-11. All results checked so far are byte-identical. One file, `A0_v0.5_F0110_fit_alt_reading.csv`, has no producing script in the delivered code yet. Details: [`model/README.md`](model/README.md).
+The integrator regenerated every round on 2026-12-11. Every result file regenerated so far is byte-identical, including the full v0.5 decision run. One file, `A0_v0.5_F0110_fit_alt_reading.csv`, has no producing script in the delivered code yet. Details: [`model/README.md`](model/README.md).
 
 ## Rules used
 
