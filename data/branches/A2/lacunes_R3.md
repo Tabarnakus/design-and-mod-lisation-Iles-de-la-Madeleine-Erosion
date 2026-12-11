@@ -1,0 +1,9 @@
+# Gaps Register — Branch A2 Round 3 (`lacunes_R3.md`)
+
+- **Date:** 2026-12-11 · **Branch:** A2
+
+| Item / Site | Missing Data / Gap | Status & Access Details | Organization / Source |
+|---|---|---|---|
+| **`ATL24` Nearshore Bathymetry (`DOI 10.5067/ATLAS/ATL24.002` & `V003`)** | Official `ATL24` seafloor-classified depths, uncertainties, and post-2023 nearshore bar detection along `RGT 392, 735, 834, 1177` | **Granules exist in NASA CMR (`194` `v002`, `253` `v003`), but HDF5 files are gated behind NASA Earthdata Login** (`nsidc-cumulus-prod-protected`) and SlideRule's `atl24` API (`sliderule.slideruleearth.io`) returned HTTP 403 without OAuth credentials. Key matching `v002` granules: `ATL24_20190821165414_08340406_006_02_002_01.h5_shLyl3VP`, `ATL24_20230905060739_11772002_006_02_002_01.h5_shLyl3VP`, `ATL24_20231205014726_11772102_006_02_002_01.h5_shLyl3VP`, `ATL24_20240304212648_11772202_006_01_002_01.h5_shLyl3VP` (full list in `L2_icesat2_crossings_R3.csv`). | NASA NSIDC DAAC / SlideRule Earth (authenticated Earthdata session) |
+| **`ATL24` `2025–2026` Coverage** | `ATL24` granules after `2024-12-02` over Îles-de-la-Madeleine | **Not yet published in NASA CMR** as of `2026-12-11` (`ATL24` `v002` ends `2024-11-03`, `v003` ends `2024-12-02` for our RGTs; `ATL03` V007 extends to `2026-09-09`). | NASA NSIDC DAAC |
+| **Colocated `F0110` & `F0108` Exact-Repeat Profiles** | Exact same-RGT/same-beam (`< 10 m` lateral offset) before (`<2023-07`) and after (`>2023-09`) ICESat-2 tracks on `F0110` and `F0108` | Different beams/RGTs crossed `F0110` before (`2018-12` `T20/T22`, `2019-08` `T02/T05`, `2021-12` `T25`), at end of placement (`2023-09-05` `T13/T15`), and after (`2026-08-30` `T06/T08`), with `~50–350 m` alongshore separation between pre- and post-2023 crossings. | NASA ICESat-2 orbital geometry |
