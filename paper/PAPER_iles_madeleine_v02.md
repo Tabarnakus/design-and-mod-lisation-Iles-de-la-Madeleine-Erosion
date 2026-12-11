@@ -149,16 +149,16 @@ For scale, the 2023 placement is about 15 times smaller than the Bacton–Walcot
 
 ### 6.1 Field surveys (Goudreault 2025)
 
-The only survey-derived volumes found for the islands come from Goudreault's 2018–2019 campaigns. All values are level B; the integrator could not reach the thesis server to check them, so they are NV.
+The only survey-derived volumes found for the islands come from Goudreault's 2018–2019 campaigns. All values are level B. The Pointe-aux-Loups 2018–2019 budget was checked against the thesis (printed p. 169) by the author on 11 December 2026 (V); the other values are NV.
 
-- **Pointe-aux-Loups, December 2018 – May 2019:** about 7,950 m³ eroded, of which about 6,600 m³ left the study reach and about 1,350 m³ stayed in it. The lower foreshore did not accumulate the sand lost from the nourished reach. Its final destination is not identified.
-- **Pointe-aux-Loups, May – August 2019:** net balance of about +3,370 m³, dominated by a placement.
+- **Pointe-aux-Loups, December 2018 – May 2019:** strong erosion in the centre-south of the reach and reshaping by machinery in the centre-north. Of about 7,950 m³ eroded, about 6,600 m³ left the study reach. The only material that stayed, about 1,350 m³, had accumulated along the road edge and moved toward the rock groyne in the centre-north. The final destination of the exported sand is not identified.
+- **Pointe-aux-Loups, May – August 2019:** net balance of about +3,370 m³ out of about 10,050 m³ moved, dominated by a placement. The about 3,340 m³ eroded stayed in the system: it was the reshaping of sand piles accumulated along Route 199.
 - **Pointe-aux-Loups, August – December 2019:** about 9,570 m³ added for armour repairs after Dorian, and about 8,260 m³ eroded on the two untreated flanks.
 - **La Martinique:** a placement of about 5,400 m³ in December 2018, then about 9,260 m³ eroded during post-tropical storm Dorian (September 2019), described as near-total erosion of the fill.
 - **Episodic retreat of the fill:** up to 9 m at Pointe-aux-Loups and 3.5 m at La Martinique. The author links the storm sensitivity to fine sand placed at a steep slope.
 - **Not available in the thesis:** the retention percentage of a known fill cohort, a quantified service life, and the split of losses between offshore, dune and downdrift. The thesis analysis ends in 2019, so it does not cover the 2023 placement.
 
-The thesis therefore shows that the fill is mobile at the scale of single storms, and that much of it leaves the reach rather than staying on the lower beach.
+The thesis therefore shows that the fill is mobile at the scale of single storms, that most of the eroded sand leaves the reach, and that what stays ends up along the road. That is direct field support for treating road-edge sand as part of the budget (Section 7.4).
 
 ### 6.2 Satellite series, same month
 
@@ -283,7 +283,7 @@ Some monitoring is cheap enough to start without waiting for agency data (A5; co
 ## 11. Limitations
 
 - **Open sources only.** No agency files or survey data were requested for this version.
-- **Uneven checking.** Many register entries are NV. The Goudreault values used here are NV because the thesis server could not be reached by the integrator.
+- **Uneven checking.** Many register entries are NV. Of the Goudreault values, only the Pointe-aux-Loups 2018–2019 budget has been checked against the thesis so far.
 - **Satellite limits.** The satellite series cannot resolve single-transect changes below about 12 m and cannot measure volume. The control used in Section 6.2 receives road-shoulder sand.
 - **Model limits.** The model is a one-line model of a straight 1 km reach with continuous loss rates, no storm events, no profile module and no fence or vegetation trapping. All fitted runs use data already seen and are exploratory. About 47 % of the v0.3 runs were invalid (anti-diffusive), so results lean toward higher drift rates.
 - **One alternative model output** has no producing script yet.
@@ -293,7 +293,7 @@ Some monitoring is cheap enough to start without waiting for agency data (A5; co
 - Refit the model to the control-relative F0110 series and to F0108 once transect positions are known.
 - Compute the high-angle wave share from MSC50 if the hourly data are obtained.
 - Submit the data requests in Table 7.
-- Check the remaining NV entries, starting with the Goudreault values.
+- Check the remaining NV entries, starting with the other Goudreault values.
 
 ## Data and code availability
 
