@@ -1,0 +1,5 @@
+id,site,nature_cout,montant_cad,annee_reference_nominale,longueur_m,ratio_cad_par_m,source_montant,source_longueur,consultation,limite
+A1-01,"Cap-aux-Meules – étangs aérés, protection initiale",réel rapporté,200000,2012,100,2000.00,S25,S25,2026-12-09,"Coût rapporté rétrospectivement dans un document municipal, sans décompte publié"
+A1-15,"La Grave – Havre-Aubert, baie de Plaisance",annoncé,7400000,2022,640,11562.50,S01,S01,2026-12-09,"Budget global du lot, pas un coût réel vérifié"
+A1-16,"Cap-aux-Meules – falaise, étangs aérés à Jos-Lebourdais",annoncé,11600000,2022,850,13647.06,S02,S05,2026-12-09,"Budget annoncé, pas un coût réel vérifié"
+A1-18,"Cap-aux-Meules – étangs aérés, reconstruction après Fiona",engagé,1069851.95,2023,160,6686.57,S27,S26,2026-12-09,"Maximum contractuel conditionnel avant taxes, pas un coût réel"

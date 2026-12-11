@@ -1,0 +1,4 @@
+# Model (branch A0). Versions used for the committed results; newer versions should also work.
+numpy>=2.0
+pandas>=2.2
+pytest>=8.0

@@ -1,0 +1,15 @@
+label,family,source,scenario,annual_counterpart,stockpile_years,placement_m3,in_integrator_scale_range,n_param_sets,n_valid_pairs,diff_time_mean_min_advance_vs_S0_reach_m_min,diff_time_mean_min_advance_vs_S0_reach_m_max,diff_reach_years_at_or_seaward_of_2026_min,diff_reach_years_at_or_seaward_of_2026_max,diff_retained_fraction_reach_y30_min,diff_retained_fraction_reach_y30_max,diff_max_retreat_outside_reach_vs_S0_m_min,diff_max_retreat_outside_reach_vs_S0_m_max,share_pairs_large_better_time_mean,share_pairs_large_better_years_2026
+exploratory,GE,GE-2014-reusable,GE-in,GE-ann,0,108875,True,96,96,-0.61585,2.24559,0,11,-0.177761,-0.038675,-7.10543e-15,1.77636e-15,0.8125,0.302083
+exploratory,GE,GE-2014-reusable,GE-up,GE-ann,0,108875,True,96,96,-3.67879,-0.56049,0,0,-0.924347,-0.145844,-7.10543e-15,2.66453e-15,0,0
+exploratory,GE,GE-campaign,GE-in,GE-ann,0,200000,True,96,72,-0.892147,3.92521,0,18,-0.177009,-0.042279,-3.55272e-15,1.77636e-15,0.75,0.402778
+exploratory,GE,GE-campaign,GE-up,GE-ann,0,200000,True,96,72,-6.75491,-1.09651,0,4,-0.930943,-0.146433,-2.22049e-15,1.77636e-15,0,0.0138889
+exploratory,SP,harbour-q25500,SP-in,SP-ann,3,76500,False,96,60,-12.8142,-3.5892,-30,0,0.017736,0.058914,-8.88178e-15,2.66453e-15,0,0
+exploratory,SP,harbour-q25500,SP-in,SP-ann,5,127500,True,96,48,-14.1204,-4.4416,-30,0,0.028586,0.096002,-8.88178e-15,2.66453e-15,0,0
+exploratory,SP,harbour-q25500,SP-in,SP-ann,10,255000,False,96,18,-10.1225,-6.6138,-30,0,0.056527,0.173843,-8.88178e-15,4.4409e-16,0,0
+exploratory,SP,harbour-q25500,SP-up,SP-ann,3,76500,False,96,60,-26.2812,-11.9589,-30,0,-0.718884,-0.123043,-8.88178e-15,4.44089e-15,0,0
+exploratory,SP,harbour-q25500,SP-up,SP-ann,5,127500,True,96,48,-25.8653,-12.295,-30,0,-0.725185,-0.136774,-8.88178e-15,1.42109e-14,0,0
+exploratory,SP,harbour-q25500,SP-up,SP-ann,10,255000,False,96,18,-16.9874,-13.0807,-30,0,-0.741873,-0.236353,-8.88178e-15,4.4409e-16,0,0
+exploratory,SP,harbour-q45000,SP-in,SP-ann,3,135000,True,96,30,-15.4548,-6.4561,-30,0,0.036992,0.058768,-8.88178e-15,3.55272e-15,0,0
+exploratory,SP,harbour-q45000,SP-in,SP-ann,5,225000,True,96,12,-12.9081,-8.0278,-30,0,0.057679,0.083925,-8.88178e-15,1.77636e-15,0,0
+exploratory,SP,harbour-q45000,SP-up,SP-ann,3,135000,True,96,30,-43.6609,-21.1624,-30,0,-0.41573,-0.125206,-8.88178e-15,3.55272e-15,0,0
+exploratory,SP,harbour-q45000,SP-up,SP-ann,5,225000,True,96,12,-29.047,-21.7742,-30,0,-0.426509,-0.200937,-8.88178e-15,1.77636e-15,0,0

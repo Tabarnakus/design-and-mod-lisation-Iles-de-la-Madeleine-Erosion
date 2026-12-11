@@ -1,0 +1,5 @@
+site,type_sediment,d50_mm,source,niveau_preuve,notes
+chenal_Grande_Entree_dredged,sand (coarse to medium),0.25,"BAPE Grande-Entrée dredging impact study 2005 (CJB Environnement)",B,"Mean grain diameter of sand to be dredged; 2005 sampling."
+plages_Baie_de_Plaisance,medium to fine sand,introuvable,"Bernatchez et al. 2010 UQAR characterization",B,"Medium to fine sand dominant on upper and lower beach."
+plages_Pointe-aux-Loups,sand,introuvable,"Bernatchez et al. 2010 UQAR characterization",B,"Detailed grain size reported in the 2010 report; specific d50 with page number introuvable in open extracts."
+falaises_gres,sandstone grains,0.06-0.5,"BAPE Grande-Entrée documents",B,"Friable red sandstone cliffs."

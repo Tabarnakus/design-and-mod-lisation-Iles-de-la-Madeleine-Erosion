@@ -1,0 +1,5 @@
+id,variable,unite,min,central,max,contexte,source,niveau_preuve,consultation,emploi
+A1-20,volume projeté,m³,100000,introuvable,120000,"Communiqué 2023, volume prévu avant le chantier de recharge de Pointe-aux-Loups",S10,A,2026-12-09,Scénarios documentaires seulement
+A1-22,largeur du talus à la mise en place,m,10,introuvable,15,"Autumn 2024 maintenance talus, Pointe-aux-Loups preferred under C7; location unconfirmed. MTMD figures relayed by CFIM.",S11,C,2026-12-10,Reported placement geometry; exclude from site-specific calibration until location is confirmed.
+A1-12,estimation initiale du Détroit,CAD nominaux 2022,10000000,introuvable,25000000,Communiqué de mars 2022. Prix de contrat publié séparément dans le registre,S18,A,2026-12-09,Comparaison documentaire seulement
+A1-13,estimation des deux phases du pont Keating,CAD nominaux 2022,1000000,introuvable,5000000,"Communiqué de mars 2022, enveloppe commune des phases 1 et 2",S18,A,2026-12-09,Comparaison documentaire seulement

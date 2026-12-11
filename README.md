@@ -1,41 +1,83 @@
 # Magdalen Islands: restarting the sand cycle
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25057041.svg)](https://doi.org/10.5281/zenodo.25057041)
+[![tests](https://github.com/Tabarnakus/design-and-mod-lisation-Iles-de-la-Madeleine-Erosion/actions/workflows/tests.yml/badge.svg)](https://github.com/Tabarnakus/design-and-mod-lisation-Iles-de-la-Madeleine-Erosion/actions/workflows/tests.yml)
 
-Evidence register of coastal works, costs and measured outcomes on the Îles-de-la-Madeleine (Québec), with a testable design hypothesis.
+An independent public audit of the beach-nourishment works on the Îles-de-la-Madeleine (Québec): an open register of the money, the sand and the measured results, plus a decision analysis built on a reproducible sand-budget model.
 
-**Status: working draft v0.1.** Published to be checked and criticized. The sand-budget model (branch A0) is not included yet; it will come in v0.2.
+**Status: data and model release v0.2 (paper still v0.1).** Published to be checked and criticized.
 
-## In short
+## What this is, and what it is not
 
-- Public reporting lists announced and committed money (309.7 M$ committed province-wide, 2022-23 to 2025-26) but no measured performance.
-- No actual (réel) spend and no post-placement sand volume could be found for any project in open sources.
-- The Pointe-aux-Loups cost trail rises from a 10–25 M$ estimate (2022) to 37.3 M$ announced (2023) and 40.5 M$ authorized.
-- Tide-corrected Sentinel-2 shoreline series (172 transects, 2018–2026): net changes at the nourished sites are all within the ±12.3 m detection threshold. Performance is not detectable from free 10 m imagery; that is not the same as "no change".
-- Design hypothesis (untested): one large updrift placement of harbour-dredged sand, plus sand fences and native beach grass, may retain more sand per dollar than repeated small placements. v0.2 will test it.
+- **It is** a register built from open sources only, where every value carries an evidence level and a spot-check status; a sand-budget model whose code, tests and results are all here; and a short list of the measurements that would settle the open questions.
+- **It is not** field work. The reference field study of these sites is Goudreault (2025), UQAR master's thesis, *Évaluation de l'efficacité des travaux de rechargement de plage dans l'estuaire maritime et le golfe du Saint-Laurent* ([PDF](https://semaphore.uqar.ca/id/eprint/3438/1/Marc-Olivier_Goudreault_octobre2025.pdf)), with RTK profiles and terrain models at La Martinique and Pointe-aux-Loups. This repository is meant to complement that work, not to compete with it.
+
+## Main results so far
+
+**Money.** Public reporting lists announced and committed amounts (309.7 M$ committed province-wide, 2022-23 to 2025-26) but no measured performance. Pointe-aux-Loups rises from a 10–25 M$ estimate (2022) to 37.3 M$ announced (2023) and 40.5 M$ authorized; published contractor-invoice subtotals were found for La Grave (5.79 M$) and Cap-aux-Meules (10.79 M$), before taxes and settlement. Amounts of different kinds are never added together.
+
+**Sand.**
+- Harbour dredging produces sand: about 25,500–45,000 m³/yr across the harbours (level C), and about 200,000 m³ per Grande-Entrée campaign, of which 108,875 m³ was reusable in 2014 (level A).
+- Shoulder sand removed from Route 199 is about 2,500 m³/yr (5,000 t; GHD 2016, level B).
+- Goudreault (2025) measured about 7,950 m³ eroded and 6,600 m³ leaving the Pointe-aux-Loups reach in winter 2018–19.
+
+**Measured results.**
+- Tide-corrected Sentinel-2 series, same-month (September) comparison: Pointe-aux-Loups transect F0110 moved +18.9 m (2022→2023, after the placement) and then −15.5 m (2023→2026).
+- Across all 172 transects, 2018→2026 net changes at the nourished sites stay within the ±12.3 m two-date detection threshold.
+
+**Decision analysis (model A0 v0.5, exploratory).**
+- Annual placement is more robust than one large campaign: the campaign wins in only 27 % of the settings that fit F0110.
+- The v0.1 design hypothesis, one large updrift placement, is **not supported**. In-reach placement beats updrift in 84–87 % of fitted settings, and updrift wins only if alongshore leakage is near 300 m/yr, which no measurement constrains yet.
+
+## Correction to the v0.1 draft
+
+The v0.1 paper says no post-placement sand volume was found for any project. That is wrong: Goudreault (2025) reports survey-derived volumes for La Martinique and Pointe-aux-Loups (2018–2019). The correction will be in paper v0.2; the volumes are already in [`data/branches/A1/A1_S67_islands_evidence.csv`](data/branches/A1/A1_S67_islands_evidence.csv).
 
 ## Contents
 
 | Path | Content |
 |---|---|
-| [`paper/`](paper/) | Working draft v0.1 (English): [`Iles_de_la_Madeleine_sand_cycle_v0.1.pdf`](paper/Iles_de_la_Madeleine_sand_cycle_v0.1.pdf), Markdown source and build script |
-| [`data/integrator/`](data/integrator/) | Evidence register (every value with evidence level and spot-check status) and the spot-check log |
-| [`data/branches/A1/`](data/branches/A1/) | Dated maintenance placements by MTMD site code, and source keys |
-| [`data/branches/A2/`](data/branches/A2/) | Tide-corrected satellite shoreline synthesis |
-| [`data/branches/A3/`](data/branches/A3/) | Water levels, sea-level scenarios, retreat rates, drift directions, grain size |
-| [`data/branches/A4/`](data/branches/A4/) | Analogues (Bacton, Sand Engine, Columbia River mouth), cold climate, dunes and vegetation, dredged sand, legal framework, funding |
+| [`paper/`](paper/) | Working draft v0.1 (PDF, Markdown source, build script) |
+| [`model/`](model/) | Branch A0: sand-budget model code, 32 tests, all results, model descriptions v0.2–v0.5, frozen predictions, reproduction script |
+| [`data/integrator/`](data/integrator/) | Evidence register, spot-check log, review rounds 1–4, briefs, inputs passed to A0, MSC50 grid points, branch logs |
+| [`data/branches/A1/`](data/branches/A1/) | Works register, spending evidence, Route 199 sand removal, 78-source catalogue, Goudreault (2025) extraction |
+| [`data/branches/A2/`](data/branches/A2/) | Sentinel-2 shoreline and vegetation-line measurements (v0.1, v0.2 same-month, round 2), transects, image sources |
+| [`data/branches/A3/`](data/branches/A3/) | Waves, drift, wind, ice, water levels, grain size, retreat, model parameters, MSC50 access |
+| [`data/branches/A4/`](data/branches/A4/) | Analogues (Bacton, Sand Engine, Columbia River mouth), cold climate, dunes, dredged sand, legal framework, funding; earlier versions in `history/` |
+| [`data/branches/A5/`](data/branches/A5/) | Low-cost monitoring options (CoastSnap, drone photogrammetry, RTK profiles) and technology catalogue; earlier versions in `history/` |
+
+Each branch folder keeps its own `synthese`, `lacunes` (gaps) and `conflits` (conflicts) files. Files ending in `_v02` or `_R2` are later rounds of the same branch.
+
+## Reproduce
+
+```bash
+pip install -r requirements.txt
+python -m pytest -q model/tests      # 32 tests
+python model/reproduce.py            # regenerates the fast results and compares them byte for byte
+```
+
+The integrator regenerated every round on 2026-12-11. All results checked so far are byte-identical. One file, `A0_v0.5_F0110_fit_alt_reading.csv`, has no producing script in the delivered code yet. Details: [`model/README.md`](model/README.md).
 
 ## Rules used
 
 - Evidence levels: **A** official document, public-agency data or peer-reviewed paper; **B** technical report, thesis, municipal document; **C** media, company site, testimony.
-- **V** = spot-checked by the integrator against the original; **NV** = not yet checked.
+- **V** = spot-checked by the integrator against the original; **NV** = not yet checked. At least 10 % of each branch's sources are spot-checked.
 - Values not found are written *introuvable* (not found). Nothing is estimated.
 - Units as reported. No tonne → m³ conversion anywhere.
 - Conflicting sources are both kept. Estimate, announced, committed, contract, authorized and actual amounts are never added together.
+- Model predictions were frozen, with hashes, before the data were opened. Everything fitted afterwards is labelled exploratory.
 
 ## Method and branches
 
-The work is split into independent branches (A0–A5) that do not see each other's outputs; an integrator compiles them, keeps conflict registers and spot-checks sources. The branches include generative artificial-intelligence systems working under the direction and responsibility of the author. Same method as the [Qattara](https://github.com/Tabarnakus/Tabarnackus-Design-Modelisation-) and [Lac Tremblant](https://github.com/Tabarnakus/lake-tremblant) projects.
+The work is split into independent branches (A0 model, A1 works and money, A2 satellite measurement, A3 natural forces, A4 nature-based solutions, sand sources and law, A5 monitoring technology). The branches do not see each other's outputs. An integrator compiles them, keeps conflict registers and spot-checks sources. The branches include generative artificial-intelligence systems working under the direction and responsibility of the author. Same method as the [Qattara](https://github.com/Tabarnakus/Tabarnackus-Design-Modelisation-) and [Lac Tremblant](https://github.com/Tabarnakus/lake-tremblant) projects.
+
+## Data that would settle the open questions
+
+1. Repeat beach-profile or LiDAR surveys after each placement (volumes, not shoreline positions).
+2. Hourly MSC50 wave directions at grid points M6012490 and M6012099 ([`data/integrator/MSC50_grid_points.md`](data/integrator/MSC50_grid_points.md)), to measure the share of waves arriving at more than 45°.
+3. Exact positions of transects F0108 and F0110 relative to the 2023 placement footprint.
+4. Where the sand leaving the reach goes (dune, nearshore or downdrift). This sets the leakage rate that decides in-reach against updrift.
+5. Actual spend per project.
 
 ## Build the PDF
 
@@ -44,14 +86,10 @@ cd paper/build
 python3 build.py ../PAPER_iles_madeleine_v01.md ../Iles_de_la_Madeleine_sand_cycle_v0.1.pdf   # pandoc + XeLaTeX
 ```
 
-## Data requests
-
-The data that would make nourishment performance measurable (repeat beach surveys, wave-direction climate, drift rates, sand removed from Route 199, actual spend) are listed in section 9 of the paper, with their likely holders.
-
 ## Licence
 
-Paper and data: [CC BY 4.0](LICENSE). Facts reproduced from third-party documents remain attributed to those documents.
+Paper, data and code: [CC BY 4.0](LICENSE). Facts reproduced from third-party documents remain attributed to those documents.
 
 ## Citation
 
-See [`CITATION.cff`](CITATION.cff). Zenodo archive: [doi.org/10.5281/zenodo.25057041](https://doi.org/10.5281/zenodo.25057041).
+See [`CITATION.cff`](CITATION.cff). Zenodo archive (v0.1): [doi.org/10.5281/zenodo.25057041](https://doi.org/10.5281/zenodo.25057041).

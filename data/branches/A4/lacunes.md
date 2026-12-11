@@ -20,3 +20,8 @@
 - Cold climate: volume, cost, measured retention for Le Goulet and Cedar Dunes (cost, volume at Le Goulet); Nova Scotia, Great Lakes, Baltic, Alaska projects; measured ice effect on nourishment lifetime: not found.
 - Marram planting cost, sand-capture rates for Quebec/Maritimes fences in m3/m/yr: not found. Page numbers: not found for all new items.
 - Not done this pass: dredged sand per harbour (Cap-aux-Meules, Havre-Aubert, Millerand, DFO small craft harbours); Quebec legal path beyond what is already in L4_cadre_legal.md (Pointe-aux-Loups and La Martinique decrees still not found).
+
+## Added 2026-12-10 (round 3)
+- Harbour volumes after 2022-23, grain size, contamination, dredging and transport cost per harbour: not found. Underlying study behind the Radio-Canada table: not found.
+- Page numbers for BAPE PR5.1.1 table 2.3, NRCan passage, REE documents: not found.
+- Exemption decree for La Martinique, Gazette officielle entries, decree numbers/dates for Pointe-aux-Loups beach works (apart from 1661-2023 and authorization 3216-02-086): not found. LQE regulation and MELCCFP sediment guidance text: not found. Notice-to-start delays: not found.

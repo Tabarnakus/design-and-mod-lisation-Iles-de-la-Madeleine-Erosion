@@ -1,0 +1,6 @@
+cellule_id,nom,limites_approx,type_cote,source,niveau_preuve,notes
+PAL,Pointe-aux-Loups,route 199 nord,plage/dune/tombolo,Bernatchez et al. 2012 / études UQAR locales,A,"Unité hydrosédimentaire documentée"
+BP,Baie de Plaisance,route 199 sud,plage/dune,Bernatchez et al. 2012 / études UQAR locales,A,"Unité hydrosédimentaire documentée"
+CAM_HAM,Cap-aux-Meules / Havre-aux-Maisons,,mixte,Bernatchez et al. 2012,A,"Unité listée"
+GE,Grande-Entrée,,mixte,Bernatchez et al. 2012,A,"Unité listée"
+autre_251,251 zones homogènes,ensemble côte,varié,Bernatchez et al. 2012,A,"Découpage détaillé disponible en SIG UQAR"

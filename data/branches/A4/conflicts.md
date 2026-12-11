@@ -9,3 +9,6 @@
 - MCR: 6.3 Mm3 placed yet Benson Beach lost 2.1±0.8 Mm3 (OFR 2020-1045); the XBeach paper says rapidly eroded beach sand likely stays in the inner bar. Different time scales/compartments; unresolved.
 
 - Sand accumulation: Le Goulet net +71.9 m3/m over 5 years includes nourishment and structures; the urban-beach figure (~2 m3/m/yr) is a different setting. Not comparable; both kept.
+
+- Grande-Entrée sand volume: 186,875 m3 sand in the 2014 campaign, of which 108,875 m3 could be reused (BAPE PR5.1.1) versus ">120,000 m3 delivered to storage" in 2022-23 (quebec.ca 2023): different campaigns, not a true conflict.
+- Harbour volumes: the Radio-Canada table (up to 45,000 m3/yr for all fishing harbours) is much lower than Grande-Entrée channel campaigns (about 200,000 m3); different scopes (DFO harbours vs Mines Seleine channel).

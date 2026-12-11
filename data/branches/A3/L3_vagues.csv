@@ -1,0 +1,4 @@
+sector,mean_height_m,mean_period_s,dominant_direction,share_waves_angle_gt45_pct,source,evidence_level,notes
+ensemble,introuvable,introuvable,introuvable,introuvable,MSC50 / WW3 / ERA5 / DFO buoys,A,"Hourly MSC50 (1954-2018) and WW3 extractions exist in UQAR studies; full roses and >45° share not extracted in open sources. Request from ECCC Climate Services or UQAR/LDGIZC."
+Grande-Entree_example,6.84,8.4,introuvable,introuvable,Auger 2025 UQAR WW3 for Dorian,B,"Example extreme; not climatology"
+Fiona_2022,introuvable,introuvable,introuvable,introuvable,municipal capsules,C,"Water level ~2.55 m cited"

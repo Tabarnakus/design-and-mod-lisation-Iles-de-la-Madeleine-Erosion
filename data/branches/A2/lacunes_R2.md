@@ -1,0 +1,18 @@
+# Gaps Register — Branch A2 (lacunes.md, Round 2)
+
+- **Date:** 2026-12-10
+
+- **Branch:** A2
+
+- **Rule 1 & Rule 8:** Unfound or inaccessible values are recorded here rather than estimated. No external organizations were contacted; only the agencies and specific datasets to request are listed.
+
+| **Item / Site**                         | **Missing Data**                                                                       | **Reason Not Resolved in Branch A2**                                                                                                  | **Organization to Request From**                                          |
+|-----------------------------------------|----------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
+| **Pointe-aux-Loups F0108 (2024)**       | Exact day-month dates and spatial polygons for the 3 maintenance placements (14,399 t) | REE 3211-02-322-31.pdf Tableau 6-1 lists only *"3 entretiens en 2024"* without calendar dates                                         | Ministère des Transports et de la Mobilité durable (MTMD)                 |
+| **La Martinique F0103 (2024–2025)**     | Exact day-month dates for the 7 maintenance placements (14,594 t)                      | REE 3211-02-322-31.pdf Tableau 6-1 lists only *"7 entretiens entre 2024 et 2025"*                                                     | Ministère des Transports et de la Mobilité durable (MTMD)                 |
+| **Cap-aux-Meules (2022 & Dec 2024)**    | Reliable before/after waterline & dry beach width                                      | 10 m Sentinel-2 NDWI = 0 is confounded by port seawalls, riprap, cliff shadows, and urban surfaces (only 4–7/18 transects valid)      | Municipalité des Îles-de-la-Madeleine / UQAR LDGIZC (SIGEC Web)           |
+| **La Grave Control Beach**              | Steep gravel-tombolo control with ~8°–13° azimuth                                      | Sandy_Hook_N_CTRL (0.3° azimuth) matches exposure direction but is a gentle sand spit (1:42.1 vs 1:9.0) with only 6–7 valid transects | UQAR LDGIZC (SIGEC Web)                                                   |
+| **Québec Orthophotos (0.08–0.50 m)**    | Exact capture dates and sub-meter shoreline digitizing (2018–2026)                     | Bulk GPKG index (Index_Imagerie_orthorectifiee_GPKG.zip) returned HTTP 503; interactive map requires browser interaction              | Ministère des Ressources naturelles et des Forêts (MRNF) / Données Québec |
+| **Local Wave Runup & Storm Surge**      | Wave runup correction per scene beyond CHS Cap-aux-Meules tide gauge                   | CHS 01970 (wlo/wlp) corrects astronomical + surge water level at Cap-aux-Meules, not local wave setup/runup on open Gulf beaches      | CHS / Environment and Climate Change Canada (ECCC)                        |
+| **Historical Aerial Photos (pre-1992)** | Georeferenced 1960s–1980s frames                                                       | Require manual frame selection, ordering/download, and orthorectification                                                             | NRCan (EODMS/NAPL) / BAnQ / Geoselec                                      |
+| **Google Earth & PlanetScope**          | Sub-meter historical snapshots & 3.7 m PlanetScope                                     | Google Earth Pro timeline requires interactive desktop inspection; PlanetScope is commercial at 47.4°N                                | Google Earth Pro / Planet Labs PBC                                        |

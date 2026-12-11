@@ -1,0 +1,33 @@
+label,scenario,Qmax_m3_per_yr,D_active_m,high_angle_share,dx_m,status,retained_fraction_reach_y30,max_retreat_outside_reach_vs_S0_m
+exploratory,S1,10000,6,0,50,ok,0.892822,3.55271e-15
+exploratory,S2a,10000,6,0,50,ok,0.140147,3.55271e-15
+exploratory,S1,10000,6,0,25,ok,0.891014,2.22045e-15
+exploratory,S2a,10000,6,0,25,ok,0.141004,1.77636e-15
+exploratory,S1,10000,6,0.5,50,"INVALID: net local diffusivity < 0 (anti-diffusive, ill-posed in v0.2)",,
+exploratory,S2a,10000,6,0.5,50,"INVALID: net local diffusivity < 0 (anti-diffusive, ill-posed in v0.2)",,
+exploratory,S1,10000,6,0.5,25,"INVALID: net local diffusivity < 0 (anti-diffusive, ill-posed in v0.2)",,
+exploratory,S2a,10000,6,0.5,25,"INVALID: net local diffusivity < 0 (anti-diffusive, ill-posed in v0.2)",,
+exploratory,S1,10000,10,0,50,ok,0.939284,0
+exploratory,S2a,10000,10,0,50,ok,0.0945016,0
+exploratory,S1,10000,10,0,25,ok,0.937541,8.88178e-16
+exploratory,S2a,10000,10,0,25,ok,0.0956269,8.88178e-16
+exploratory,S1,10000,10,0.5,50,"INVALID: net local diffusivity < 0 (anti-diffusive, ill-posed in v0.2)",,
+exploratory,S2a,10000,10,0.5,50,"INVALID: net local diffusivity < 0 (anti-diffusive, ill-posed in v0.2)",,
+exploratory,S1,10000,10,0.5,25,"INVALID: net local diffusivity < 0 (anti-diffusive, ill-posed in v0.2)",,
+exploratory,S2a,10000,10,0.5,25,"INVALID: net local diffusivity < 0 (anti-diffusive, ill-posed in v0.2)",,
+exploratory,S1,300000,6,0,50,ok,0.326498,0
+exploratory,S2a,300000,6,0,50,ok,0.180647,1.55431e-15
+exploratory,S1,300000,6,0,25,ok,0.326287,7.77156e-16
+exploratory,S2a,300000,6,0,25,ok,0.180635,7.77156e-16
+exploratory,S1,300000,6,0.5,50,ok,0.71535,0
+exploratory,S2a,300000,6,0.5,50,"INVALID: net local diffusivity < 0 (anti-diffusive, ill-posed in v0.2)",,
+exploratory,S1,300000,6,0.5,25,"INVALID: net local diffusivity < 0 (anti-diffusive, ill-posed in v0.2)",,
+exploratory,S2a,300000,6,0.5,25,"INVALID: net local diffusivity < 0 (anti-diffusive, ill-posed in v0.2)",,
+exploratory,S1,300000,10,0,50,ok,0.403676,1.33227e-15
+exploratory,S2a,300000,10,0,50,ok,0.216247,1.33227e-15
+exploratory,S1,300000,10,0,25,ok,0.403309,8.88178e-16
+exploratory,S2a,300000,10,0,25,ok,0.216217,8.88178e-16
+exploratory,S1,300000,10,0.5,50,ok,0.800596,1.06581e-14
+exploratory,S2a,300000,10,0.5,50,"INVALID: net local diffusivity < 0 (anti-diffusive, ill-posed in v0.2)",,
+exploratory,S1,300000,10,0.5,25,ok,0.786832,0
+exploratory,S2a,300000,10,0.5,25,"INVALID: net local diffusivity < 0 (anti-diffusive, ill-posed in v0.2)",,

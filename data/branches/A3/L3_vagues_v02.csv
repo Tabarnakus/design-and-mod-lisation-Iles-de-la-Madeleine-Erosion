@@ -1,0 +1,4 @@
+sector,grid_point_approx,period,source,method,shore_normal_azimuth_deg,share_time_gt45_pct,share_energy_gt45_pct,label,notes
+Pointe-aux-Loups,47.5N_61.7W,1940-present,ERA5 (Copernicus CDS),mean wave direction (mwd) vs local shore normal,introuvable,introuvable,introuvable,offshore/coarse,"ERA5 wave grid ~0.5°. No pre-computed >45° share available. Requires hourly download + processing. Shore-normal azimuth not measured here."
+Baie_de_Plaisance,47.3N_61.8W,1940-present,ERA5 (Copernicus CDS),mean wave direction (mwd) vs local shore normal,introuvable,introuvable,introuvable,offshore/coarse,"Same as above. Convergent bay; local normals vary. Offshore/coarse only."
+global_islands,47.4N_61.8W,1940-present,ERA5 (Copernicus CDS),not computed,introuvable,introuvable,introuvable,offshore/coarse,"Open data available; computation not performed in this round. MSC50 preferred for higher resolution but restricted access."

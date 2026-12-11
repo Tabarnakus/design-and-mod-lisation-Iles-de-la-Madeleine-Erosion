@@ -1,0 +1,4 @@
+cellule,direction_derive,taux_m3_an,methode,points_divergence_convergence,source,niveau_preuve
+Baie_de_Plaisance,convergent to center,introuvable,photo-interpretation + profiles,divergent at ends; convergence at center of bay,Bernatchez et al. 2010 UQAR,B,"Main cell has convergent longshore drift; accumulation at center >1 m/yr over 5.7 km (1963-2008). Cells: Anse aux Étangs, main bay, Sandy Hook."
+Pointe-aux-Loups,NE (south to north),introuvable,photo-interpretation + profiles,main drift NE along unit,Bernatchez et al. 2010 UQAR / 2012,B,"Principal drift from south to north. Some local accretion NE of Cap du Dauphin."
+global_plages,variable,net +1300,beach profiles 500 m cells,configured around islands,Dubois ~1990,B,"Erosion 294800 m3/yr / sedimentation 296100 m3/yr"

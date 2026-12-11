@@ -1,0 +1,7 @@
+item,metric,value,unit,context,source,evidence,accessed
+sand fence,sand accumulation,0.9-1.8,m of sand height per year,"Britain, suitable sites; NOT m3/m/yr; no Magdalen data",https://conservationhandbooks.com/sand-dunes-introduction/dune-profiling-and-stabilisation/fencing/,C,2026-12-09
+sand fence,capture rate,not found,m3/m/yr,,,,2026-12-09
+sand fence,capital cost,"500-2,500",GBP per 100 m length,"Wales, undated",https://cyfoethnaturiolcymru.gov.uk/media/685972/cym-report-207-advice-options-for-sand-dune-management-for-flood-and-coastal-defence.pdf,A/B,2026-12-09
+marram planting (A. arenaria),cost,"100-1,500",GBP per 100 m2,"Wales, undated; Magdalen species is A. breviligulata: not found in sources",same Wales report,A/B,2026-12-09
+sand recycling/placement,cost,5-50,GBP per m3,Wales,same Wales report,A/B,2026-12-09
+sand fence/marram,lifetime,not found,years,,,,2026-12-09

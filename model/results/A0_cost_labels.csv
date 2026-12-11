@@ -1,0 +1,3 @@
+item,amount_CAD,amount_type,divisor,value,unit,note
+Pointe-aux-Loups,3.73e+07,announced (V),"planned placement 110,000 m³ (NV, midpoint)",339,CAD per m³ placed,whole project incl. tubes and other works; not sand cost alone
+Pointe-aux-Loups,3.73e+07,announced (V),"reach length 1,000 m (lower bound of 'more than 1 km')",37300,CAD per m of shore (upper bound),per year of protection: not computable (no years-to-threshold without initial width and minimum width)

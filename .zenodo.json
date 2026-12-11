@@ -1,5 +1,5 @@
 {
-  "title": "Restarting the Sand Cycle on the Magdalen Islands: An Evidence Register of Coastal Works, Costs and Measured Outcomes, with a Testable Design Hypothesis (working draft v0.1)",
+  "title": "Restarting the Sand Cycle on the Magdalen Islands: An Independent Audit of Beach-Nourishment Works, with an Open Register and a Reproducible Sand-Budget Model (data and model release v0.2)",
   "upload_type": "publication",
   "publication_type": "workingpaper",
   "creators": [
@@ -8,10 +8,10 @@
       "affiliation": "Independent researcher, Québec, Canada"
     }
   ],
-  "description": "<p>Working draft v0.1. Evidence register, from open sources only, of coastal works on the Îles-de-la-Madeleine (Québec): what was built, what it cost (estimate, announced, committed, contract and authorized amounts kept separate), what sand was placed, and what has been measured since. Every value carries an evidence level (A/B/C) and a spot-check status. Tide-corrected Sentinel-2 shoreline series (172 transects, 2018–2026) show that net changes at the nourished sites are within the ±12.3 m detection threshold of 10 m imagery. The draft states an untested design hypothesis (one large updrift placement of harbour-dredged sand with sand fences and native beach grass versus repeated small placements) to be tested by a sand-budget model in v0.2, and lists the data requests that would make performance measurable.</p>",
+  "description": "<p>Data and model release v0.2 (the paper is still the v0.1 working draft). An independent public audit, from open sources only, of the beach-nourishment works on the Îles-de-la-Madeleine (Québec): an open register of the money (estimate, announced, committed, contract, authorized and invoiced amounts kept separate), the sand (harbour dredging, Route 199 shoulder sand, placements) and the measured results, with an evidence level (A/B/C) and a spot-check status for every value. It complements, and cites as the reference field study, Goudreault (2025, UQAR master's thesis).</p><p>New in v0.2: the full sand-budget model (one-line shoreline model with closed budget, cross-shore loss and alongshore leakage), with code, 32 unit tests, all results and a script that regenerates them; same-month tide-corrected Sentinel-2 series (Pointe-aux-Loups F0110: +18.9 m after the 2023 placement, then −15.5 m by 2026); the works and spending register; the Goudreault (2025) extraction; dredged-sand, legal and analogue files; low-cost monitoring options; and the MSC50 wave-hindcast grid points to request.</p><p>Decision analysis (exploratory, fitted to data already seen): annual placement is more robust than one large campaign (the campaign wins in 27% of fitted settings). The v0.1 hypothesis of one large updrift placement is not supported: in-reach placement wins in 84–87% of fitted settings, and updrift wins only if alongshore leakage is near 300 m/yr, which no measurement constrains yet. Correction to v0.1: post-placement survey volumes do exist (Goudreault 2025).</p>",
   "license": "cc-by-4.0",
   "access_right": "open",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "language": "eng",
   "keywords": [
     "Îles-de-la-Madeleine",
@@ -21,6 +21,9 @@
     "sand cycle",
     "dredged sediment",
     "nature-based solutions",
-    "public accountability"
+    "public accountability",
+    "shoreline model",
+    "Sentinel-2",
+    "reproducible research"
   ]
 }

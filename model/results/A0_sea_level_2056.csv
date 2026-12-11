@@ -1,0 +1,4 @@
+scenario,rise_by_2100_m,assumed_linear_rate_m_per_yr,rise_2026_2056_m,shoreline_recession_m,effect_on_S_minus_S0_metrics
+"SSP5-8.5 Cap-aux-Meules (B, V)",0.87,0.01176,0.353,Bruun factor x rise; active slope introuvable,none (uniform sink cancels; see test)
+"High scenario, low end (A, V)",1.41,0.01905,0.572,Bruun factor x rise; active slope introuvable,none (uniform sink cancels; see test)
+"High scenario, high end (A, V)",1.6,0.02162,0.649,Bruun factor x rise; active slope introuvable,none (uniform sink cancels; see test)
