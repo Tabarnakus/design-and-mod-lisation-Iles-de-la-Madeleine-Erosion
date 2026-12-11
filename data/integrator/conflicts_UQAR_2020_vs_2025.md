@@ -9,9 +9,15 @@ Integrator note, 2026-12-11. Both documents come from the UQAR coastal laborator
 |---|---|---|---|
 | Pointe-aux-Loups, Dec 2018 – May 2019: eroded / exported / stayed | ±7,950 / ±6,600 / ±1,350 m³ (p. 105) | same (printed p. 169) | agree; G2025 checked by the author (V) |
 | Pointe-aux-Loups, May – Aug 2019 | +3,370 of ±10,050 m³ mobilized (p. 105) | same (p. 169) | agree |
-| La Martinique, Dec 2018 point placement (south sector) | ±12,000 m³ (p. 94) | ±5,400 m³ (printed p. 144) | **conflict** |
+| La Martinique, Dec 2018 point placement (south sector) | ±12,000 m³ (p. 94) | ±5,400 m³ (printed p. 144; checked by the author on screen, V) | **conflict** |
 | La Martinique, Sept 2019 rebuilding | ±7,200 m³ "artificiellement déposés" (p. 95) | ±7,200 m³ total = ±2,600 m³ placed + ±4,600 m³ natural deposition (pp. 145–148) | **conflict** (G2025 splits the total) |
 | Maximum recession of the Pointe-aux-Loups fill | up to 6.5 m (p. 124) | up to 9 m (as extracted by A1) | **conflict**; G2025 value NV |
 | Pointe-aux-Loups recharge sector | "peut être considéré comme un foyer d'érosion" (p. 123) | — | SF2020 only |
 
 SF2020 values were read through a text extraction of the PDF (fragments quoted verbatim), not yet checked page by page: NV. G2025 is the later document and may hold corrected values; neither is preferred until the lab confirms. Paper v0.2 used the G2025 values for La Martinique and the 9 m figure; v0.3 will show both.
+
+## Note on the La Martinique placement (2026-12-11)
+
+The G2025 sentence on printed p. 144 is otherwise the same as the SF2020 sentence on p. 94: inputs of ±4,000 m³, "essentiellement d'origine anthropique", coming from a point placement in the south of the reach in December 2018. Only the placement volume differs (±12,000 vs ±5,400 m³). With net inputs of ±4,000 m³ over the period, ±5,400 m³ is the more consistent value, which suggests G2025 corrected SF2020. This is a reading, not a confirmation; the question is put to the laboratory.
+
+Side observation on the same page (G2025 p. 144, sector 4): beach widths at mean sea level are given as 34.68 to 80.43 m with a mean of 33.41 m, which is below the stated minimum. Not used anywhere in this project.
